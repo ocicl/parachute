@@ -4,6 +4,6 @@ An extensible and cross-compatible testing framework.
 
 |---------+-----------------------------------------------|
 | source  | git:https://codeberg.org/shinmera/parachute.git |
-| commit  | c704a92                                       |
+| commit  | 50a5d0b                                       |
 | systems | parachute                                     |
 |---------+-----------------------------------------------| 
