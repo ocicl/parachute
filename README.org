@@ -2,8 +2,13 @@
 
 An extensible and cross-compatible testing framework.
 
+This package is the upstream source below plus a temporary patch,
+=egcl.patch=, that adds Evergreen Common Lisp (EGCL) support.
+=prep.sh= applies it before packaging.  Remove both once
+the pull request proposed upstream at https://codeberg.org/shinmera/parachute is merged.
+
 |---------+-----------------------------------------------|
 | source  | git:https://codeberg.org/shinmera/parachute.git |
-| commit  | 50a5d0b                                       |
+| commit  | 0000000                                       |
 | systems | parachute                                     |
 |---------+-----------------------------------------------| 

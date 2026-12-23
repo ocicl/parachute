@@ -1,0 +1,25 @@
+From 819d22b180f2202a09163fe355dfb4861246d88d Mon Sep 17 00:00:00 2001
+From: Anthony Green <green@moxielogic.com>
+Date: Wed, 23 Dec 2026 09:10:00 -0500
+Subject: [PATCH] Add support for Evergreen Common Lisp (EGCL)
+
+---
+ toolkit.lisp | 3 ++-
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+diff --git a/toolkit.lisp b/toolkit.lisp
+index 6470f50..77f52be 100644
+--- a/toolkit.lisp
++++ b/toolkit.lisp
+@@ -196,6 +196,7 @@
+   #+lispworks (lispworks:quit :status code :confirm NIL :return NIL :ignore-errors-p T)
+   #+mcl (progn code (ccl:quit))
+   #+mkcl (mk-ext:quit :exit-code code)
++  #+egcl (egcl-ext:exit :code code)
+   #+sbcl (sb-ext:exit :code code)
+-  #-(or abcl allegro clasp clisp clozure cmucl ecl gcl genera lispworks mcl mkcl sbcl scl xcl)
++  #-(or abcl allegro clasp clisp clozure cmucl ecl egcl gcl genera lispworks mcl mkcl sbcl scl xcl)
+   (error "Quit ~d" code))
+-- 
+2.56.1
+
