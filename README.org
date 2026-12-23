@@ -9,6 +9,6 @@ the pull request proposed upstream at https://codeberg.org/shinmera/parachute is
 
 |---------+-----------------------------------------------|
 | source  | git:https://codeberg.org/shinmera/parachute.git |
-| commit  | 0000000                                       |
+| commit  | 50a5d0b                                       |
 | systems | parachute                                     |
 |---------+-----------------------------------------------| 
